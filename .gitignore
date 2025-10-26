@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.wav
+*.mid
+*.midi
+tabs/
+temp*.wav
+temp*.mid
+test_*.wav
+test_*.py
